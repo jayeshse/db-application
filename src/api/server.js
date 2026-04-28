@@ -14,7 +14,6 @@ app.use((req, res, next) => {
     next();
 });
 
-// ==================== HEALTH CHECK ====================
 // ==================== HEALTH CHECK (PRODUCTION-READY) ====================
 app.get('/health', async (req, res) => {
     const health = {
