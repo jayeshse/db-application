@@ -447,7 +447,7 @@ async function startServer() {
         await connectRabbitMQ();
         
         // Start Express server
-        app.listen(PORT, () => {
+        app.listen(PORT, '0.0.0.0', () => {
             console.log('');
             console.log('═══════════════════════════════════════════');
             console.log('🚀 Order Processing API Server Started');
